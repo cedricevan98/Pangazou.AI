@@ -35,7 +35,3 @@ Younger Sabahans are increasingly disconnected from their native dialects and lo
 ## Status
 
 In development.
-
-## Author
-
-Cedric Evan Cyril Gerald
